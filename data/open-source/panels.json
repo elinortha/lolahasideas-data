@@ -1,0 +1,236 @@
+{
+  "source": {
+    "name": "GitHub Innovation Graph",
+    "url": "https://github.com/github/innovationgraph",
+    "terms": "CC0-1.0"
+  },
+  "first_quarter": "2020 Q1",
+  "latest_quarter": "2026 Q2",
+  "economies_latest": 231,
+  "activity": [
+    {
+      "quarter": "2020 Q1",
+      "pushes": 80818507,
+      "developers": 45478340,
+      "repositories": 122435835,
+      "organizations": 3060639
+    },
+    {
+      "quarter": "2020 Q2",
+      "pushes": 97826757,
+      "developers": 49504193,
+      "repositories": 131344838,
+      "organizations": 3297720
+    },
+    {
+      "quarter": "2020 Q3",
+      "pushes": 90342286,
+      "developers": 53248431,
+      "repositories": 139783519,
+      "organizations": 3459677
+    },
+    {
+      "quarter": "2020 Q4",
+      "pushes": 95305074,
+      "developers": 57102973,
+      "repositories": 148841391,
+      "organizations": 3611035
+    },
+    {
+      "quarter": "2021 Q1",
+      "pushes": 100124471,
+      "developers": 60958885,
+      "repositories": 158145816,
+      "organizations": 3791651
+    },
+    {
+      "quarter": "2021 Q2",
+      "pushes": 106274154,
+      "developers": 64820144,
+      "repositories": 168292701,
+      "organizations": 3980789
+    },
+    {
+      "quarter": "2021 Q3",
+      "pushes": 99170316,
+      "developers": 68834671,
+      "repositories": 178669508,
+      "organizations": 4127472
+    },
+    {
+      "quarter": "2021 Q4",
+      "pushes": 107413770,
+      "developers": 72973877,
+      "repositories": 189422371,
+      "organizations": 4269912
+    },
+    {
+      "quarter": "2022 Q1",
+      "pushes": 117027199,
+      "developers": 78157383,
+      "repositories": 201630254,
+      "organizations": 4427115
+    },
+    {
+      "quarter": "2022 Q2",
+      "pushes": 125509146,
+      "developers": 82925785,
+      "repositories": 213352044,
+      "organizations": 4579894
+    },
+    {
+      "quarter": "2022 Q3",
+      "pushes": 125575542,
+      "developers": 87669771,
+      "repositories": 225008094,
+      "organizations": 4740526
+    },
+    {
+      "quarter": "2022 Q4",
+      "pushes": 135432974,
+      "developers": 92469733,
+      "repositories": 236976800,
+      "organizations": 4882014
+    },
+    {
+      "quarter": "2023 Q1",
+      "pushes": 144228396,
+      "developers": 98055745,
+      "repositories": 249269143,
+      "organizations": 5114783
+    },
+    {
+      "quarter": "2023 Q2",
+      "pushes": 147009169,
+      "developers": 104004958,
+      "repositories": 261958738,
+      "organizations": 5327671
+    },
+    {
+      "quarter": "2023 Q3",
+      "pushes": 141334665,
+      "developers": 109933535,
+      "repositories": 274085233,
+      "organizations": 5525799
+    },
+    {
+      "quarter": "2023 Q4",
+      "pushes": 149427748,
+      "developers": 115546343,
+      "repositories": 286680464,
+      "organizations": 5728898
+    },
+    {
+      "quarter": "2024 Q1",
+      "pushes": 153037523,
+      "developers": 122294466,
+      "repositories": 299711891,
+      "organizations": 5974446
+    },
+    {
+      "quarter": "2024 Q2",
+      "pushes": 158300927,
+      "developers": 127678376,
+      "repositories": 312806520,
+      "organizations": 6201611
+    },
+    {
+      "quarter": "2024 Q3",
+      "pushes": 152879513,
+      "developers": 133336845,
+      "repositories": 325655062,
+      "organizations": 6422126
+    },
+    {
+      "quarter": "2024 Q4",
+      "pushes": 167788463,
+      "developers": 139576363,
+      "repositories": 339496216,
+      "organizations": 6714321
+    },
+    {
+      "quarter": "2025 Q1",
+      "pushes": 177693914,
+      "developers": 147168716,
+      "repositories": 354242319,
+      "organizations": 7058992
+    },
+    {
+      "quarter": "2025 Q2",
+      "pushes": 209236125,
+      "developers": 155321068,
+      "repositories": 370919525,
+      "organizations": 7330201
+    },
+    {
+      "quarter": "2025 Q3",
+      "pushes": 214957089,
+      "developers": 166552398,
+      "repositories": 388185398,
+      "organizations": 7652378
+    },
+    {
+      "quarter": "2025 Q4",
+      "pushes": 246758015,
+      "developers": 178660558,
+      "repositories": 406484821,
+      "organizations": 7933225
+    },
+    {
+      "quarter": "2026 Q1",
+      "pushes": 319841623,
+      "developers": 192326991,
+      "repositories": 427792765,
+      "organizations": 8409214
+    },
+    {
+      "quarter": "2026 Q2",
+      "pushes": 407605336,
+      "developers": 209096270,
+      "repositories": 453514308,
+      "organizations": 8978734
+    }
+  ],
+  "licence_mix": [
+    {
+      "licence": "MIT",
+      "first": 44.91,
+      "latest": 51.54
+    },
+    {
+      "licence": "NOASSERTION",
+      "first": 16.63,
+      "latest": 14.25
+    },
+    {
+      "licence": "Apache-2.0",
+      "first": 14.49,
+      "latest": 14.2
+    },
+    {
+      "licence": "GPL-3.0",
+      "first": 11.61,
+      "latest": 8.49
+    },
+    {
+      "licence": "AGPL-3.0",
+      "first": 1.45,
+      "latest": 3.4
+    },
+    {
+      "licence": "BSD-3-Clause",
+      "first": 2.69,
+      "latest": 1.65
+    },
+    {
+      "licence": "GPL-2.0",
+      "first": 2.52,
+      "latest": 1.56
+    },
+    {
+      "licence": "Other",
+      "first": 5.7,
+      "latest": 4.91
+    }
+  ]
+}
